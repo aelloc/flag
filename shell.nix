@@ -24,5 +24,6 @@ pkgs.mkShell {
   shellHook = ''
     echo Hello
 
+    python check.py
   '';
 }
